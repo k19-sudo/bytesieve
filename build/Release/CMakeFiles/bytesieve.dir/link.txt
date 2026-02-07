@@ -1,0 +1,2 @@
+/usr/bin/ar qc libbytesieve.a CMakeFiles/bytesieve.dir/src/bytesieve.cpp.o
+/usr/bin/ranlib libbytesieve.a

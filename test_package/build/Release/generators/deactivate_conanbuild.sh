@@ -1,0 +1,1 @@
+. "/home/kaanmert/METU/CNG300/ByteSieve/test_package/build/Release/generators/deactivate_conanbuildenv-release-x86_64.sh"

@@ -1,0 +1,1 @@
+. "/home/kaanmert/METU/CNG300/ByteSieve/build/Release/generators/conanbuildenv-release-x86_64.sh"

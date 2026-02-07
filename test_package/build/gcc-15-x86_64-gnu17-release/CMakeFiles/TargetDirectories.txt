@@ -1,0 +1,3 @@
+/home/kaanmert/METU/CNG300/ByteSieve/test_package/build/gcc-15-x86_64-gnu17-release/CMakeFiles/example.dir
+/home/kaanmert/METU/CNG300/ByteSieve/test_package/build/gcc-15-x86_64-gnu17-release/CMakeFiles/edit_cache.dir
+/home/kaanmert/METU/CNG300/ByteSieve/test_package/build/gcc-15-x86_64-gnu17-release/CMakeFiles/rebuild_cache.dir
